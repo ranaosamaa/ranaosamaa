@@ -7,9 +7,6 @@
 </p>
 
 <p align="center">
-  <code>status: active</code> · <code>focus: ML systems</code> · <code>mode: building</code>
-</p>
-<p align="center">
   <a href="https://www.linkedin.com/in/ranaosama/">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
